@@ -60,14 +60,13 @@ class StockItemController extends Controller
         ],
         'manufacturer' => 'nullable|integer|exists:manufacturer,id',
         'unit' => 'required|integer|exists:units,id',
-        'barcode' => 'required|unique:stock_items,barcode',
+        'barcode' => 'unique:stock_items,barcode',
         'salesRate' => 'nullable|numeric|min:0',
       ],
       [
         'name.required' => 'Name is required',
         'unit.required' => 'Unit is required',
         'unit.integer' => 'Please select a valid unit',
-        'barcode.required' => 'Barcode is required',
         'sub_category.exists' => 'Selected sub category does not belong to the selected category.',
       ]
     );

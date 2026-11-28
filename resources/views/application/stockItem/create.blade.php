@@ -76,9 +76,9 @@
                                     </div>
                                     <div class="col-12 col-sm-6 mb-2">
                                         <div class="row">
-                                            <label class="col-sm-4 col-form-label" for="barcode">Barcode No <span class="text-danger">*</span></label>
+                                            <label class="col-sm-4 col-form-label" for="barcode">Barcode No</label>
                                             <div class="col-sm-8">
-                                                <input type="text" id="barcode" class="form-control" name="barcode" placeholder="Enter Barcode No" value="{{ old('barcode') }}" required />
+                                                <input type="text" id="barcode" class="form-control" name="barcode" placeholder="Enter Barcode No" value="{{ old('barcode') }}" />
                                             </div>
                                         </div>
                                     </div>
