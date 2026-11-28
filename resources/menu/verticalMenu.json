@@ -1,0 +1,498 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "permission":"dashboard",
+      "name": "Dashboards",
+      "icon": "menu-icon tf-icons bx bx-home-circle",
+      "slug": "dashboard-analytics"
+    },
+    {
+      "url": "/report",
+      "permission":"report",
+      "name": "Report",
+      "icon": "menu-icon tf-icons bx bx-detail",
+      "slug": ["report"], 
+      "submenu": [
+        {
+          "name": "Accounts Report",
+          "permission":"report",
+          "slug": ["report-accounts-ledger-statement","report-accounts-cashflow-statement","report-accounts-subgroup-summary","report-accounts-maingroup-summary","report-accounts-periodic-pl-account"],
+          "submenu": [
+            {
+              "name": "Ledger Statement",
+              "url": "report/accounts/ledger-statement",
+              "permission":"report",
+              "slug": "report-accounts-ledger-statement"
+            },
+            {
+              "name": "Cashflow Statement",
+              "url": "report/accounts/cashflow-statement",
+              "permission":"report",
+              "slug": "report-accounts-cashflow-statement"
+            },
+            {
+              "name": "Sub Group Summary",
+              "url": "report/accounts/subgroup-summary",
+              "permission":"report",
+              "slug": "report-accounts-subgroup-summary"
+            },
+            {
+              "name": "Main Group Summary",
+              "url": "report/accounts/maingroup-summary",
+              "permission":"report",
+              "slug": "report-accounts-maingroup-summary"
+            },
+            {
+              "name": "Periodic P/L Account",
+              "url": "report/accounts/periodic-pl-account",
+              "permission":"report",
+              "slug": "report-accounts-periodic-pl-account"
+            }
+          ]
+        },
+        {
+          "name": "Sales Report",
+          "permission":"report",
+          "slug": [
+            "report-sales-stock-position",
+            "report-sales-stock-position-report",
+            "report-sales-stock-item-history",
+            "report-sales-stock-item-history-report",
+            "report-sales-sales-statement",
+            "report-sales-sales-statement-report",
+            "report-sales-purchase-statement",
+            "report-sales-purchase-statement-report"
+          ],
+          "submenu": [
+            {
+              "name": "Stock Position",
+              "url": "report/sales/stock-position",
+              "permission":"report",
+              "slug": "report-sales-stock-position"
+            },
+            {
+              "name": "Sales Item History",
+              "url": "report/sales/stock-item-history",
+              "permission":"report",
+              "slug": "report-sales-stock-item-history"
+            },
+            {
+              "name": "Sales Statement",
+              "url": "report/sales/sales-statement",
+              "permission":"report",
+              "slug": "report-sales-sales-statement"
+            },
+            {
+              "name": "Purchase Statement",
+              "url": "report/sales/purchase-statement",
+              "permission":"report",
+              "slug": "report-sales-purchase-statement"
+            }
+          ]
+        },
+        {
+          "name": "Materials Report",
+          "permission":"inventory",
+          "slug": ["report-materials-raw-materials-ledger","report-materials-raw-materials-ledger-report"],
+          "submenu": [
+            {
+              "name": "Raw Materials Ledger",
+              "url": "/report/materials/raw-materials-ledger",
+              "permission":"report",
+              "slug": "report-materials-raw-materials-ledger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Purchase",
+      "permission":"purchase",
+      "icon": "menu-icon tf-icons bx bx-collection",
+      "slug": ["purchase-new","purchase-new-desktop","purchase-return","purchase-list"], 
+      "submenu": [
+        {
+          "url": "/purchase/new-desktop",
+          "permission":"basic",
+          "name": "New Purchase",
+          "slug": "purchase-new-desktop"
+        },
+        {
+          "url": "/purchase/new",
+          "permission":"mobile_entry",
+          "name": "New Purchase",
+          "slug": "purchase-new"
+        },
+        {
+          "url": "purchase/list",
+          "permission":"basic",
+          "name": "Purchase List",
+          "slug": "purchase-list"
+        }
+      ]
+    },
+    {
+      "name": "Sales",
+      "permission":"sales",
+      "icon": "menu-icon tf-icons bx bx-collection",
+      "slug": ["sales-new","sales-return","sales-list","sales-update","sales-invoice-pp"], 
+      "submenu": [
+        {
+          "url": "/sales/invoice-pp",
+          "permission":"printing_press",
+          "name": "New Invoice (PP)",
+          "slug": "sales-invoice-pp"
+        },
+        {
+          "url": "/sales/new-desktop",
+          "permission":"basic",
+          "name": "New Invoice",
+          "slug": "sales-new-desktop"
+        },
+        {
+          "url": "/sales/new",
+          "permission":"mobile_user",
+          "name": "New Invoice",
+          "slug": "sales-new"
+        },
+        {
+          "url": "sales/list",
+          "permission":"basic",
+          "name": "Invoice List",
+          "slug": "sales-list"
+        }
+      ]
+    },
+    {
+      "name": "Challan",
+      "permission":"sales",
+      "icon": "menu-icon tf-icons bx bx-package",
+      "slug": ["challan-create","challan-entry","challan-list","challan-index","challan-edit","challan-details"],
+      "submenu": [
+        {
+          "url": "/challan/create",
+          "permission":"basic",
+          "name": "New Challan",
+          "slug": "challan-create"
+        },
+        {
+          "url": "/challan/list",
+          "permission":"basic",
+          "name": "Challan List",
+          "slug": "challan-list"
+        }
+      ]
+    },
+    {
+      "name": "Voucher",
+      "permission":"voucher",
+      "icon": "menu-icon tf-icons bx bx-detail",
+      "slug": "voucher", 
+      "submenu": [
+        {
+          "name": "Receive",
+          "permission":"basic",
+          "slug": ["voucher-receive-cash","voucher-receive-bank"],
+          "submenu": [
+            {
+              "name": "Cash",
+              "url": "/voucher/receive-cash",
+              "permission":"basic",
+              "slug": "voucher-receive-cash"
+            },
+            {
+              "name": "Bank",
+              "url": "/voucher/receive-bank",
+              "permission":"basic",
+              "slug": "voucher-receive-bank"
+            }
+          ]
+        },
+        {
+          "name": "Payment",
+          "permission":"basic",
+          "slug": ["voucher-payment-cash","voucher-payment-bank","voucher-adjustment-update"],
+          "submenu": [
+            {
+              "url": "voucher/payment-cash",
+              "permission":"basic",
+              "name": "Cash",
+              "slug": "voucher-payment-cash"
+            },
+            {
+              "url": "voucher/payment-bank",
+              "permission":"basic",
+              "name": "Bank",
+              "slug": "voucher-payment-bank"
+            }
+          ]
+        },
+        {
+          "name": "Adjustment",
+          "url": "voucher/adjustment",
+          "permission":"basic",
+          "slug": "voucher-adjustment"
+        },
+        {
+          "name": "List",
+          "url": "voucher/list",
+          "permission":"basic",
+          "slug": "voucher-list"
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "permission":"inventory",
+      "icon": "menu-icon tf-icons bx bx-detail",
+      "slug": "inventory", 
+      "submenu": [
+        {
+          "name": "MRR",
+          "permission":"basic",
+          "slug": ["inventory-mrr-entry","inventory-mrr-create","inventory-mrr-list","inventory-mrr-edit","inventory-mrr-details"],
+          "submenu": [
+            {
+              "name": "Entry",
+              "url": "/mrr/entry",
+              "permission":"basic",
+              "slug": "inventory-mrr-entry"
+            },
+            {
+              "name": "List",
+              "url": "/mrr/list",
+              "permission":"basic",
+              "slug": "inventory-mrr-list"
+            }
+          ]
+        },
+        {
+          "name": "Issue to Production",
+          "permission":"basic",
+          "slug": ["inventory-issue-production-entry","inventory-issue-production-create","inventory-issue-production-list","inventory-issue-production-edit","inventory-issue-production-details"],
+          "submenu": [
+            {
+              "name": "Entry",
+              "url": "/issue-production/entry",
+              "permission":"basic",
+              "slug": "inventory-issue-production-entry"
+            },
+            {
+              "name": "List",
+              "url": "/issue-production/list",
+              "permission":"basic",
+              "slug": "inventory-issue-production-list"
+            }
+          ]
+        },
+        {
+          "name": "Production",
+          "permission":"basic",
+          "slug": ["inventory-production-entry","inventory-production-create","inventory-production-list","inventory-production-edit","inventory-production-details"],
+          "submenu": [
+            {
+              "name": "Entry",
+              "url": "/production/entry",
+              "permission":"basic",
+              "slug": "inventory-production-entry"
+            },
+            {
+              "name": "List",
+              "url": "/production/list",
+              "permission":"basic",
+              "slug": "inventory-production-list"
+            }
+          ]
+        },
+        {
+          "name": "Raw Material",
+          "permission":"basic",
+          "slug": ["inventory-material"],
+          "submenu": [
+            {
+              "name": "Items",
+              "permission":"basic",
+              "slug": ["inventory-material-item-create","inventory-material-item-lists","inventory-material-item-edit","inventory-material-item-update"],
+              "submenu": [
+                {
+                  "name": "Item Entry",
+                  "url": "/material/item-create",
+                  "permission":"basic",
+                  "slug": "inventory-material-item-create"
+                },
+                {
+                  "name": "Item List",
+                  "url": "/material/item-lists",
+                  "permission":"basic",
+                  "slug": "inventory-material-item-lists"
+                }
+              ]
+            },
+            {
+              "name": "Groups",
+              "url": "/material/groups",
+              "permission":"basic",
+              "slug": "inventory-material-groups"
+            },
+            {
+              "name": "Raw Materials Ledger",
+              "url": "/report/materials/raw-materials-ledger",
+              "permission":"basic",
+              "slug": "inventory-material-raw-materials-ledger"
+            }
+          ]
+        },
+        {
+          "name": "BOM",
+          "permission":"basic",
+          "slug": ["inventory-bom"],
+          "submenu": [
+            {
+              "name": "Entry",
+              "url": "/voucher/receive-cash",
+              "permission":"basic",
+              "slug": "inventory-bom-entry"
+            },
+            {
+              "name": "List",
+              "url": "/voucher/receive-bank",
+              "permission":"basic",
+              "slug": "inventory-bom-list"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Setting",
+      "permission":"setting",
+      "icon": "menu-icon tf-icons bx bx-cog me-2",
+      "slug": ["setting-group","setting-subgroup","setting-ledger","ledger-create","setting-item","setting-item-category","setting-item-sub-category","setting-manufacturer","stockitem-create","setting-voucher-type","setting-work-type","setting-work-name","setting-master-size","setting-master-color","setting-master-weight","setting-master-paper","setting-master-lamination"],
+      "submenu": [
+        {
+          "url": "setting/group",
+          "permission":"setting",
+          "name": "Group",
+          "slug": "setting-group"
+        },
+        {
+          "url": "setting/subgroup",
+          "permission":"setting",
+          "name": "Sub Group",
+          "slug": "setting-subgroup"
+        },
+        {
+          "url": "/setting/ledger",
+          "permission":"setting",
+          "name": "Ledger/Account Head",
+          "slug": "setting-ledger"
+        },
+        {
+          "url": "/setting/item-category",
+          "permission":"setting",
+          "name": "Items Category",
+          "slug": "setting-item-category"
+        },
+        {
+          "url": "/setting/item-sub-category",
+          "permission":"setting",
+          "name": "Items Sub Category",
+          "slug": "setting-item-sub-category"
+        },
+        {
+          "url": "setting/item",
+          "permission":"setting",
+          "name": "Items",
+          "slug": "setting-item"
+        },
+        {
+          "url": "/setting/manufacturer",
+          "permission":"setting",
+          "name": "Manufacturer",
+          "slug": "setting-manufacturer"
+        },
+        {
+          "url": "/setting/voucher-type",
+          "permission":"basic",
+          "name": "Voucher Type",
+          "slug": "setting-voucher-type"
+        },
+        {
+          "url": "/setting/work-name",
+          "permission":"printing_press",
+          "name": "Work Name",
+          "slug": "setting-work-name"
+        },
+        {
+          "url": "/setting/work-types",
+          "permission":"printing_press",
+          "name": "Work Type",
+          "slug": "setting-work-types"
+        },
+        {
+          "url": "/setting/master_size",
+          "permission":"printing_press",
+          "name": "Size",
+          "slug": "setting-master-size"
+        },
+        {
+          "url": "/setting/master_color",
+          "permission":"printing_press",
+          "name": "Color",
+          "slug": "setting-master-color"
+        },
+        {
+          "url": "/setting/master_weight",
+          "permission":"printing_press",
+          "name": "Weight",
+          "slug": "setting-master-weight"
+        },
+        {
+          "url": "/setting/master_paper",
+          "permission":"printing_press",
+          "name": "Paper",
+          "slug": "setting-master-paper"
+        },
+        {
+          "url": "/setting/master_lamination",
+          "permission":"printing_press",
+          "name": "Lamination",
+          "slug": "setting-master-lamination"
+        }
+      ]
+    },
+    {
+      "name": "User Management",
+      "permission":"user_management",
+      "icon": "menu-icon tf-icons bx bx-user me-2",
+      "slug": "acl",
+      "submenu": [
+        {
+          "url": "acl/user/create",
+          "permission":"add_user",
+          "name": "User Create",
+          "slug": "acl-auth-register-basic"
+        },
+        {
+          "url": "acl/user/list",
+          "permission":"all_user",
+          "name": "User List",
+          "slug": "acl-userList"
+        },
+        {
+          "url": "acl/user/roles",
+          "permission":"all_roles",
+          "name": "Role Management",
+          "slug": "acl-manageUserRole"
+        },
+        {
+          "url": "acl/user/permissions",
+          "permission":"all_permissions",
+          "name": "Permission",
+          "slug": "acl-manageUserPermissions"
+        }
+      ]
+    }
+  ]
+}
